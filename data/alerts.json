@@ -1,5 +1,42 @@
 {
-  "generated": "2026-11-28T03:49:57",
-  "alertCount": 0,
-  "alerts": []
+  "generated": "2026-12-01T03:29:11",
+  "alertCount": 3,
+  "alerts": [
+    {
+      "symbol": "BANDHANBNK",
+      "exchange": "bse",
+      "qty": 6,
+      "avgPrice": 205.9,
+      "currentPrice": 166.3,
+      "prevSignal": "HOLD",
+      "newSignal": "SELL",
+      "score": -3.05,
+      "change": "HOLD -> SELL",
+      "timestamp": "2026-12-01T03:29:11"
+    },
+    {
+      "symbol": "HUDCO",
+      "exchange": "bse",
+      "qty": 50,
+      "avgPrice": 269.96,
+      "currentPrice": 155.55,
+      "prevSignal": "HOLD",
+      "newSignal": "SELL",
+      "score": -5.05,
+      "change": "HOLD -> SELL",
+      "timestamp": "2026-12-01T03:29:11"
+    },
+    {
+      "symbol": "VIYASH",
+      "exchange": "bse",
+      "qty": 16,
+      "avgPrice": 275.01,
+      "currentPrice": 228.4,
+      "prevSignal": "HOLD",
+      "newSignal": "SELL",
+      "score": -5.7,
+      "change": "HOLD -> SELL",
+      "timestamp": "2026-12-01T03:29:11"
+    }
+  ]
 }
