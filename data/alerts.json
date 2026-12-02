@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T10:33:00",
+  "generated": "2026-12-02T11:32:31",
   "alertCount": 1,
   "alerts": [
     {
@@ -7,12 +7,12 @@
       "exchange": "bse",
       "qty": 6,
       "avgPrice": 205.9,
-      "currentPrice": 168.9,
-      "prevSignal": "SELL",
-      "newSignal": "HOLD",
-      "score": -1.25,
-      "change": "SELL -> HOLD",
-      "timestamp": "2026-12-01T10:33:00"
+      "currentPrice": 166.0,
+      "prevSignal": "HOLD",
+      "newSignal": "SELL",
+      "score": -3.2,
+      "change": "HOLD -> SELL",
+      "timestamp": "2026-12-02T11:32:31"
     }
   ]
 }
