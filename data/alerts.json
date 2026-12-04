@@ -1,5 +1,30 @@
 {
-  "generated": "2026-12-03T21:26:50",
-  "alertCount": 0,
-  "alerts": []
+  "generated": "2026-12-04T11:01:07",
+  "alertCount": 2,
+  "alerts": [
+    {
+      "symbol": "AUBANK",
+      "exchange": "bse",
+      "qty": 14,
+      "avgPrice": 251.5,
+      "currentPrice": 958.0,
+      "prevSignal": "HOLD",
+      "newSignal": "SELL",
+      "score": -3.2,
+      "change": "HOLD -> SELL",
+      "timestamp": "2026-12-04T11:01:07"
+    },
+    {
+      "symbol": "TITAN",
+      "exchange": "nse",
+      "qty": 18,
+      "avgPrice": 3060.42,
+      "currentPrice": 4612.4,
+      "prevSignal": "BUY",
+      "newSignal": "HOLD",
+      "score": 1.2,
+      "change": "BUY -> HOLD",
+      "timestamp": "2026-12-04T11:01:07"
+    }
+  ]
 }
