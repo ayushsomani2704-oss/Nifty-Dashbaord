@@ -1,5 +1,30 @@
 {
-  "generated": "2026-12-04T21:21:02",
-  "alertCount": 0,
-  "alerts": []
+  "generated": "2026-12-05T03:30:59",
+  "alertCount": 2,
+  "alerts": [
+    {
+      "symbol": "AXISBANK",
+      "exchange": "nse",
+      "qty": 49,
+      "avgPrice": 920.65,
+      "currentPrice": 1443.0,
+      "prevSignal": "HOLD",
+      "newSignal": "BUY",
+      "score": 6.0,
+      "change": "HOLD -> BUY",
+      "timestamp": "2026-12-05T03:30:59"
+    },
+    {
+      "symbol": "JIOFIN",
+      "exchange": "nse",
+      "qty": 74,
+      "avgPrice": 272.04,
+      "currentPrice": 216.5,
+      "prevSignal": "HOLD",
+      "newSignal": "SELL",
+      "score": -5.1,
+      "change": "HOLD -> SELL",
+      "timestamp": "2026-12-05T03:30:59"
+    }
+  ]
 }
