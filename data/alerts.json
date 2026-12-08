@@ -1,54 +1,5 @@
 {
-  "generated": "2026-12-08T02:46:18",
-  "alertCount": 4,
-  "alerts": [
-    {
-      "symbol": "AUBANK",
-      "exchange": "bse",
-      "qty": 14,
-      "avgPrice": 251.5,
-      "currentPrice": 962.5,
-      "prevSignal": "SELL",
-      "newSignal": "HOLD",
-      "score": -2.75,
-      "change": "SELL -> HOLD",
-      "timestamp": "2026-12-08T02:46:18"
-    },
-    {
-      "symbol": "BANDHANBNK",
-      "exchange": "bse",
-      "qty": 6,
-      "avgPrice": 205.9,
-      "currentPrice": 157.5,
-      "prevSignal": "HOLD",
-      "newSignal": "SELL",
-      "score": -4.3,
-      "change": "HOLD -> SELL",
-      "timestamp": "2026-12-08T02:46:18"
-    },
-    {
-      "symbol": "IDEA",
-      "exchange": "nse",
-      "qty": 31,
-      "avgPrice": 17.73,
-      "currentPrice": 12.03,
-      "prevSignal": "HOLD",
-      "newSignal": "SELL",
-      "score": -4.75,
-      "change": "HOLD -> SELL",
-      "timestamp": "2026-12-08T02:46:18"
-    },
-    {
-      "symbol": "VIYASH",
-      "exchange": "bse",
-      "qty": 16,
-      "avgPrice": 275.01,
-      "currentPrice": 230.95,
-      "prevSignal": "SELL",
-      "newSignal": "HOLD",
-      "score": -2.6,
-      "change": "SELL -> HOLD",
-      "timestamp": "2026-12-08T02:46:18"
-    }
-  ]
+  "generated": "2026-12-08T07:32:07",
+  "alertCount": 0,
+  "alerts": []
 }
