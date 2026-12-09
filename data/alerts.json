@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T23:54:44",
-  "alertCount": 1,
+  "generated": "2026-12-09T06:34:23",
+  "alertCount": 3,
   "alerts": [
     {
       "symbol": "CELLO",
@@ -8,11 +8,35 @@
       "qty": 23,
       "avgPrice": 648.0,
       "currentPrice": 357.75,
+      "prevSignal": "SELL",
+      "newSignal": "HOLD",
+      "score": -2.5,
+      "change": "SELL -> HOLD",
+      "timestamp": "2026-12-09T06:34:23"
+    },
+    {
+      "symbol": "TITAN",
+      "exchange": "nse",
+      "qty": 18,
+      "avgPrice": 3060.42,
+      "currentPrice": 4828.7,
+      "prevSignal": "HOLD",
+      "newSignal": "BUY",
+      "score": 5.9,
+      "change": "HOLD -> BUY",
+      "timestamp": "2026-12-09T06:34:23"
+    },
+    {
+      "symbol": "VIYASH",
+      "exchange": "bse",
+      "qty": 16,
+      "avgPrice": 275.01,
+      "currentPrice": 234.45,
       "prevSignal": "HOLD",
       "newSignal": "SELL",
-      "score": -3.0,
+      "score": -3.15,
       "change": "HOLD -> SELL",
-      "timestamp": "2026-12-08T23:54:44"
+      "timestamp": "2026-12-09T06:34:23"
     }
   ]
 }
