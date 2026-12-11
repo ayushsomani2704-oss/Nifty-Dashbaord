@@ -1,42 +1,18 @@
 {
-  "generated": "2026-12-10T10:17:44",
-  "alertCount": 3,
+  "generated": "2026-12-11T06:21:42",
+  "alertCount": 1,
   "alerts": [
     {
-      "symbol": "KWIL",
-      "exchange": "bse",
-      "qty": 20,
-      "avgPrice": 43.48,
-      "currentPrice": 38.53,
+      "symbol": "NTPC",
+      "exchange": "nse",
+      "qty": 50,
+      "avgPrice": 356.0,
+      "currentPrice": 313.55,
       "prevSignal": "HOLD",
-      "newSignal": "BUY",
-      "score": 3.0,
-      "change": "HOLD -> BUY",
-      "timestamp": "2026-12-10T10:17:44"
-    },
-    {
-      "symbol": "PAYTM",
-      "exchange": "bse",
-      "qty": 15,
-      "avgPrice": 910.22,
-      "currentPrice": 1715.3,
-      "prevSignal": "BUY",
-      "newSignal": "HOLD",
-      "score": 1.35,
-      "change": "BUY -> HOLD",
-      "timestamp": "2026-12-10T10:17:44"
-    },
-    {
-      "symbol": "VIYASH",
-      "exchange": "bse",
-      "qty": 16,
-      "avgPrice": 275.01,
-      "currentPrice": 234.95,
-      "prevSignal": "SELL",
-      "newSignal": "HOLD",
-      "score": -2.7,
-      "change": "SELL -> HOLD",
-      "timestamp": "2026-12-10T10:17:44"
+      "newSignal": "SELL",
+      "score": -3.2,
+      "change": "HOLD -> SELL",
+      "timestamp": "2026-12-11T06:21:42"
     }
   ]
 }

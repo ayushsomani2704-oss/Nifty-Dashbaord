@@ -1,33 +1,33 @@
 {
   "APOLLOHOSP": {
     "signal": "BUY",
-    "score": 4.5,
+    "score": 4.0,
     "price": 9360.0
   },
   "ASIANPAINT": {
     "signal": "HOLD",
-    "score": 1.95,
-    "price": 2575.8
+    "score": 0.95,
+    "price": 2572.7
   },
   "ASTERDM": {
     "signal": "HOLD",
-    "score": 2.2,
+    "score": 1.7,
     "price": 792.25
   },
   "ATHERENERG": {
     "signal": "BUY",
-    "score": 5.25,
+    "score": 4.75,
     "price": 2006.0
   },
   "AUBANK": {
     "signal": "HOLD",
-    "score": -1.4,
+    "score": -1.9,
     "price": 967.0
   },
   "AXISBANK": {
     "signal": "BUY",
-    "score": 5.9,
-    "price": 1418.3
+    "score": 5.4,
+    "price": 1424.0
   },
   "BANDHANBNK": {
     "signal": "SELL",
@@ -36,12 +36,12 @@
   },
   "BHARTIARTL": {
     "signal": "BUY",
-    "score": 4.8,
-    "price": 2030.9
+    "score": 5.8,
+    "price": 2000.0
   },
   "CELLO": {
     "signal": "SELL",
-    "score": -3.5,
+    "score": -3.0,
     "price": 357.45
   },
   "ECLERX": {
@@ -51,8 +51,8 @@
   },
   "FCL": {
     "signal": "HOLD",
-    "score": 1.4,
-    "price": 46.95
+    "score": 0.75,
+    "price": 46.85
   },
   "FINPIPE": {
     "signal": "SELL",
@@ -71,18 +71,18 @@
   },
   "HAL": {
     "signal": "BUY",
-    "score": 3.55,
-    "price": 5438.0
+    "score": 4.55,
+    "price": 5475.0
   },
   "HDFCAMC": {
     "signal": "HOLD",
-    "score": 2.75,
+    "score": 1.75,
     "price": 2669.0
   },
   "HDFCBANK": {
     "signal": "HOLD",
-    "score": 1.9,
-    "price": 866.5
+    "score": 2.9,
+    "price": 854.0
   },
   "HINDCOPPER": {
     "signal": "SELL",
@@ -91,23 +91,23 @@
   },
   "HUDCO": {
     "signal": "SELL",
-    "score": -4.65,
+    "score": -4.15,
     "price": 152.7
   },
   "ICICIBANK": {
     "signal": "BUY",
     "score": 5.45,
-    "price": 1665.3
+    "price": 1660.0
   },
   "IDEA": {
     "signal": "SELL",
     "score": -5.4,
-    "price": 11.82
+    "price": 11.81
   },
   "JIOFIN": {
     "signal": "SELL",
     "score": -5.1,
-    "price": 215.7
+    "price": 212.65
   },
   "KALYANKJIL": {
     "signal": "BUY",
@@ -116,28 +116,28 @@
   },
   "KWIL": {
     "signal": "BUY",
-    "score": 3.0,
+    "score": 3.5,
     "price": 38.53
   },
   "NTPC": {
-    "signal": "HOLD",
-    "score": -2.2,
-    "price": 317.8
+    "signal": "SELL",
+    "score": -3.2,
+    "price": 313.55
   },
   "PAYTM": {
     "signal": "HOLD",
-    "score": 1.35,
+    "score": 0.85,
     "price": 1715.3
   },
   "RELIANCE": {
     "signal": "HOLD",
-    "score": 1.35,
-    "price": 1324.9
+    "score": -0.2,
+    "price": 1278.8
   },
   "SBIN": {
     "signal": "HOLD",
-    "score": 2.25,
-    "price": 1132.5
+    "score": 2.75,
+    "price": 1130.5
   },
   "SILVERIETF-E": {
     "signal": "SELL",
@@ -151,22 +151,22 @@
   },
   "TITAN": {
     "signal": "BUY",
-    "score": 5.25,
+    "score": 4.75,
     "price": 4765.8
   },
   "UNIONBANK": {
     "signal": "BUY",
-    "score": 5.8,
+    "score": 4.8,
     "price": 210.9
   },
   "VIYASH": {
     "signal": "HOLD",
-    "score": -2.7,
+    "score": -2.2,
     "price": 234.95
   },
   "YESBANK": {
     "signal": "SELL",
-    "score": -4.4,
+    "score": -3.4,
     "price": 18.22
   }
 }
