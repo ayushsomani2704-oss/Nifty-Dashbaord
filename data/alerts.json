@@ -1,30 +1,5 @@
 {
-  "generated": "2026-12-11T11:30:07",
-  "alertCount": 2,
-  "alerts": [
-    {
-      "symbol": "VIYASH",
-      "exchange": "bse",
-      "qty": 16,
-      "avgPrice": 275.01,
-      "currentPrice": 231.15,
-      "prevSignal": "HOLD",
-      "newSignal": "SELL",
-      "score": -3.1,
-      "change": "HOLD -> SELL",
-      "timestamp": "2026-12-11T11:30:07"
-    },
-    {
-      "symbol": "YESBANK",
-      "exchange": "bse",
-      "qty": 700,
-      "avgPrice": 21.99,
-      "currentPrice": 18.08,
-      "prevSignal": "SELL",
-      "newSignal": "HOLD",
-      "score": -1.4,
-      "change": "SELL -> HOLD",
-      "timestamp": "2026-12-11T11:30:07"
-    }
-  ]
+  "generated": "2026-12-12T06:20:26",
+  "alertCount": 0,
+  "alerts": []
 }
