@@ -1,172 +1,172 @@
 {
   "APOLLOHOSP": {
     "signal": "BUY",
-    "score": 3.9,
-    "price": 9275.0
+    "score": 5.4,
+    "price": 9360.0
   },
   "ASIANPAINT": {
     "signal": "HOLD",
-    "score": 1.45,
-    "price": 2572.7
+    "score": 2.4,
+    "price": 2616.6
   },
   "ASTERDM": {
     "signal": "HOLD",
-    "score": 2.1,
-    "price": 775.2
+    "score": 2.2,
+    "price": 793.6
   },
   "ATHERENERG": {
     "signal": "BUY",
-    "score": 4.25,
-    "price": 2035.3
+    "score": 4.75,
+    "price": 2015.0
   },
   "AUBANK": {
     "signal": "HOLD",
-    "score": -2.4,
-    "price": 952.0
+    "score": -2.9,
+    "price": 957.15
   },
   "AXISBANK": {
     "signal": "BUY",
-    "score": 5.9,
-    "price": 1424.0
+    "score": 6.0,
+    "price": 1467.5
   },
   "BANDHANBNK": {
     "signal": "SELL",
     "score": -4.3,
-    "price": 156.35
+    "price": 157.6
   },
   "BHARTIARTL": {
     "signal": "BUY",
-    "score": 5.8,
-    "price": 2000.0
+    "score": 4.8,
+    "price": 2024.0
   },
   "CELLO": {
     "signal": "SELL",
-    "score": -3.0,
-    "price": 357.3
+    "score": -4.8,
+    "price": 351.55
   },
   "ECLERX": {
     "signal": "HOLD",
     "score": -1.6,
-    "price": 1569.1
+    "price": 1561.5
   },
   "FCL": {
     "signal": "HOLD",
-    "score": 0.75,
-    "price": 46.85
+    "score": -0.25,
+    "price": 45.54
   },
   "FINPIPE": {
     "signal": "SELL",
-    "score": -5.2,
-    "price": 140.93
+    "score": -5.7,
+    "price": 140.73
   },
   "GOLD1-E": {
     "signal": "SELL",
-    "score": -5.05,
-    "price": 105.45
+    "score": -5.55,
+    "price": 104.37
   },
   "GROWW": {
     "signal": "BUY",
     "score": 4.55,
-    "price": 234.0
+    "price": 236.1
   },
   "HAL": {
     "signal": "BUY",
     "score": 3.55,
-    "price": 5475.0
+    "price": 5484.5
   },
   "HDFCAMC": {
     "signal": "HOLD",
     "score": 2.25,
-    "price": 2672.35
+    "price": 2630.5
   },
   "HDFCBANK": {
-    "signal": "HOLD",
-    "score": 2.9,
-    "price": 854.0
+    "signal": "BUY",
+    "score": 5.9,
+    "price": 867.65
   },
   "HINDCOPPER": {
     "signal": "SELL",
     "score": -4.85,
-    "price": 399.0
+    "price": 397.25
   },
   "HUDCO": {
     "signal": "SELL",
     "score": -3.35,
-    "price": 149.4
+    "price": 150.0
   },
   "ICICIBANK": {
     "signal": "BUY",
     "score": 4.95,
-    "price": 1660.0
+    "price": 1674.0
   },
   "IDEA": {
     "signal": "SELL",
-    "score": -5.4,
-    "price": 11.81
+    "score": -4.9,
+    "price": 11.73
   },
   "JIOFIN": {
     "signal": "SELL",
     "score": -5.1,
-    "price": 212.65
+    "price": 213.1
   },
   "KALYANKJIL": {
     "signal": "BUY",
-    "score": 4.75,
-    "price": 708.45
+    "score": 4.95,
+    "price": 688.35
   },
   "KWIL": {
     "signal": "BUY",
-    "score": 6.45,
-    "price": 40.24
+    "score": 5.75,
+    "price": 41.92
   },
   "NTPC": {
-    "signal": "SELL",
-    "score": -3.2,
-    "price": 313.55
+    "signal": "HOLD",
+    "score": -1.9,
+    "price": 318.2
   },
   "PAYTM": {
     "signal": "HOLD",
     "score": 0.05,
-    "price": 1703.3
+    "price": 1700.0
   },
   "RELIANCE": {
     "signal": "HOLD",
     "score": -0.2,
-    "price": 1278.8
+    "price": 1284.7
   },
   "SBIN": {
-    "signal": "HOLD",
-    "score": 2.25,
-    "price": 1130.5
+    "signal": "BUY",
+    "score": 5.25,
+    "price": 1141.0
   },
   "SILVERIETF-E": {
     "signal": "SELL",
-    "score": -5.15,
-    "price": 148.18
+    "score": -5.25,
+    "price": 144.28
   },
   "TARSONS": {
     "signal": "HOLD",
     "score": 1.8,
-    "price": 277.5
+    "price": 280.25
   },
   "TITAN": {
     "signal": "BUY",
-    "score": 5.4,
-    "price": 4813.7
+    "score": 4.9,
+    "price": 4811.8
   },
   "UNIONBANK": {
     "signal": "BUY",
     "score": 5.45,
-    "price": 213.85
+    "price": 213.0
   },
   "VIYASH": {
-    "signal": "SELL",
-    "score": -3.6,
-    "price": 231.15
+    "signal": "HOLD",
+    "score": -2.65,
+    "price": 233.6
   },
   "YESBANK": {
     "signal": "HOLD",
     "score": -1.4,
-    "price": 18.08
+    "price": 18.06
   }
 }
