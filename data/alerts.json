@@ -1,54 +1,30 @@
 {
-  "generated": "2026-12-12T11:48:58",
-  "alertCount": 4,
+  "generated": "2026-12-15T10:31:01",
+  "alertCount": 2,
   "alerts": [
     {
-      "symbol": "HDFCBANK",
+      "symbol": "BHARTIARTL",
       "exchange": "nse",
-      "qty": 88,
-      "avgPrice": 851.18,
-      "currentPrice": 867.65,
-      "prevSignal": "HOLD",
-      "newSignal": "BUY",
-      "score": 5.9,
-      "change": "HOLD -> BUY",
-      "timestamp": "2026-12-12T11:48:58"
-    },
-    {
-      "symbol": "NTPC",
-      "exchange": "nse",
-      "qty": 50,
-      "avgPrice": 356.0,
-      "currentPrice": 318.2,
-      "prevSignal": "SELL",
+      "qty": 19,
+      "avgPrice": 2056.55,
+      "currentPrice": 2016.3,
+      "prevSignal": "BUY",
       "newSignal": "HOLD",
-      "score": -1.9,
-      "change": "SELL -> HOLD",
-      "timestamp": "2026-12-12T11:48:58"
+      "score": 2.3,
+      "change": "BUY -> HOLD",
+      "timestamp": "2026-12-15T10:31:01"
     },
     {
-      "symbol": "SBIN",
-      "exchange": "nse",
-      "qty": 50,
-      "avgPrice": 866.45,
-      "currentPrice": 1141.0,
-      "prevSignal": "HOLD",
-      "newSignal": "BUY",
-      "score": 5.25,
-      "change": "HOLD -> BUY",
-      "timestamp": "2026-12-12T11:48:58"
-    },
-    {
-      "symbol": "VIYASH",
+      "symbol": "HDFCAMC",
       "exchange": "bse",
-      "qty": 16,
-      "avgPrice": 275.01,
-      "currentPrice": 233.6,
-      "prevSignal": "SELL",
-      "newSignal": "HOLD",
-      "score": -2.65,
-      "change": "SELL -> HOLD",
-      "timestamp": "2026-12-12T11:48:58"
+      "qty": 15,
+      "avgPrice": 2591.55,
+      "currentPrice": 2758.15,
+      "prevSignal": "HOLD",
+      "newSignal": "BUY",
+      "score": 3.5,
+      "change": "HOLD -> BUY",
+      "timestamp": "2026-12-15T10:31:01"
     }
   ]
 }
