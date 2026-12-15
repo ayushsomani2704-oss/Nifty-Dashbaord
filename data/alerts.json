@@ -1,30 +1,5 @@
 {
-  "generated": "2026-12-15T10:31:01",
-  "alertCount": 2,
-  "alerts": [
-    {
-      "symbol": "BHARTIARTL",
-      "exchange": "nse",
-      "qty": 19,
-      "avgPrice": 2056.55,
-      "currentPrice": 2016.3,
-      "prevSignal": "BUY",
-      "newSignal": "HOLD",
-      "score": 2.3,
-      "change": "BUY -> HOLD",
-      "timestamp": "2026-12-15T10:31:01"
-    },
-    {
-      "symbol": "HDFCAMC",
-      "exchange": "bse",
-      "qty": 15,
-      "avgPrice": 2591.55,
-      "currentPrice": 2758.15,
-      "prevSignal": "HOLD",
-      "newSignal": "BUY",
-      "score": 3.5,
-      "change": "HOLD -> BUY",
-      "timestamp": "2026-12-15T10:31:01"
-    }
-  ]
+  "generated": "2026-12-15T16:00:16",
+  "alertCount": 0,
+  "alerts": []
 }
