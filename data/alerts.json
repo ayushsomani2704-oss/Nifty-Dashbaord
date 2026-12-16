@@ -1,30 +1,5 @@
 {
-  "generated": "2026-12-16T09:46:41",
-  "alertCount": 2,
-  "alerts": [
-    {
-      "symbol": "AUBANK",
-      "exchange": "bse",
-      "qty": 14,
-      "avgPrice": 251.5,
-      "currentPrice": 955.1,
-      "prevSignal": "HOLD",
-      "newSignal": "SELL",
-      "score": -4.4,
-      "change": "HOLD -> SELL",
-      "timestamp": "2026-12-16T09:46:41"
-    },
-    {
-      "symbol": "VIYASH",
-      "exchange": "bse",
-      "qty": 16,
-      "avgPrice": 275.01,
-      "currentPrice": 229.6,
-      "prevSignal": "HOLD",
-      "newSignal": "SELL",
-      "score": -4.75,
-      "change": "HOLD -> SELL",
-      "timestamp": "2026-12-16T09:46:41"
-    }
-  ]
+  "generated": "2026-12-16T21:31:58",
+  "alertCount": 0,
+  "alerts": []
 }
