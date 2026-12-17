@@ -2,166 +2,171 @@
   "APOLLOHOSP": {
     "signal": "BUY",
     "score": 5.5,
-    "price": 9576.5
+    "price": 9566.0
   },
   "ASIANPAINT": {
     "signal": "HOLD",
-    "score": 2.25,
-    "price": 2611.2
+    "score": 1.75,
+    "price": 2583.3
   },
   "ASTERDM": {
     "signal": "HOLD",
-    "score": 1.35,
-    "price": 856.05
+    "score": 0.35,
+    "price": 873.1
   },
   "ATHERENERG": {
     "signal": "BUY",
-    "score": 3.25,
-    "price": 2056.25
+    "score": 4.25,
+    "price": 2053.45
   },
   "AUBANK": {
     "signal": "SELL",
-    "score": -4.9,
-    "price": 955.1
+    "score": -5.4,
+    "price": 957.7
   },
   "AXISBANK": {
     "signal": "BUY",
-    "score": 5.5,
-    "price": 1462.3
+    "score": 5.9,
+    "price": 1440.0
   },
   "BANDHANBNK": {
     "signal": "SELL",
     "score": -4.8,
-    "price": 155.25
+    "price": 151.5
   },
   "BHARTIARTL": {
     "signal": "HOLD",
     "score": 2.4,
-    "price": 2021.2
+    "price": 2020.8
   },
   "CELLO": {
     "signal": "SELL",
-    "score": -4.0,
-    "price": 347.55
+    "score": -4.3,
+    "price": 344.0
   },
   "ECLERX": {
     "signal": "HOLD",
-    "score": -1.75,
-    "price": 1550.6
+    "score": -1.95,
+    "price": 1532.8
   },
   "FCL": {
     "signal": "HOLD",
-    "score": -0.15,
-    "price": 45.28
+    "score": 0.85,
+    "price": 45.44
   },
   "FINPIPE": {
     "signal": "SELL",
-    "score": -4.8,
-    "price": 138.41
+    "score": -3.7,
+    "price": 138.81
   },
   "GOLD1-E": {
     "signal": "SELL",
-    "score": -5.55,
-    "price": 103.38
+    "score": -4.95,
+    "price": 102.36
   },
   "GROWW": {
     "signal": "BUY",
     "score": 3.45,
-    "price": 234.15
+    "price": 235.6
   },
   "HAL": {
     "signal": "BUY",
     "score": 3.55,
-    "price": 5509.5
+    "price": 5485.0
   },
   "HDFCAMC": {
     "signal": "HOLD",
     "score": 2.9,
-    "price": 2708.2
+    "price": 2689.9
   },
   "HDFCBANK": {
     "signal": "BUY",
-    "score": 4.9,
-    "price": 874.2
+    "score": 5.4,
+    "price": 879.0
   },
   "HINDCOPPER": {
     "signal": "SELL",
-    "score": -5.55,
-    "price": 382.3
+    "score": -4.55,
+    "price": 376.0
   },
   "HUDCO": {
     "signal": "SELL",
-    "score": -4.4,
-    "price": 153.55
+    "score": -4.55,
+    "price": 150.95
   },
   "ICICIBANK": {
     "signal": "BUY",
-    "score": 5.45,
-    "price": 1667.5
+    "score": 4.1,
+    "price": 1633.3
   },
   "IDEA": {
     "signal": "SELL",
-    "score": -5.4,
-    "price": 11.5
+    "score": -5.8,
+    "price": 11.21
   },
   "JIOFIN": {
     "signal": "SELL",
-    "score": -5.1,
-    "price": 212.45
+    "score": -4.3,
+    "price": 210.55
   },
   "KALYANKJIL": {
     "signal": "BUY",
-    "score": 4.25,
-    "price": 706.1
+    "score": 4.55,
+    "price": 700.0
   },
   "KWIL": {
     "signal": "BUY",
-    "score": 5.25,
-    "price": 41.67
+    "score": 5.1,
+    "price": 41.54
   },
   "NTPC": {
     "signal": "HOLD",
     "score": -1.75,
-    "price": 319.0
+    "price": 318.6
   },
   "PAYTM": {
     "signal": "HOLD",
-    "score": -0.15,
-    "price": 1645.0
+    "score": 0.35,
+    "price": 1650.4
   },
   "RELIANCE": {
     "signal": "SELL",
-    "score": -3.5,
-    "price": 1271.0
+    "score": -3.8,
+    "price": 1240.0
   },
   "SBIN": {
     "signal": "BUY",
-    "score": 5.4,
-    "price": 1119.4
+    "score": 5.3,
+    "price": 1074.0
+  },
+  "SILVERIETF-E": {
+    "signal": "SELL",
+    "score": -5.25,
+    "price": 138.89
   },
   "TARSONS": {
     "signal": "HOLD",
-    "score": 0.55,
-    "price": 270.25
+    "score": 0.05,
+    "price": 268.15
   },
   "TITAN": {
     "signal": "BUY",
-    "score": 4.9,
-    "price": 4784.5
+    "score": 4.55,
+    "price": 4734.0
   },
   "UNIONBANK": {
     "signal": "BUY",
-    "score": 4.45,
-    "price": 205.9
+    "score": 4.8,
+    "price": 196.0
   },
   "VIYASH": {
     "signal": "SELL",
     "score": -4.75,
-    "price": 229.6
+    "price": 229.0
   },
   "YESBANK": {
     "signal": "HOLD",
-    "score": -0.6,
-    "price": 18.05
+    "score": -1.55,
+    "price": 17.79
   }
 }
