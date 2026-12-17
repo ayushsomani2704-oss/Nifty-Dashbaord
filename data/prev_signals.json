@@ -6,7 +6,7 @@
   },
   "ASIANPAINT": {
     "signal": "HOLD",
-    "score": 1.75,
+    "score": 2.25,
     "price": 2611.2
   },
   "ASTERDM": {
@@ -21,7 +21,7 @@
   },
   "AUBANK": {
     "signal": "SELL",
-    "score": -4.4,
+    "score": -4.9,
     "price": 955.1
   },
   "AXISBANK": {
@@ -31,12 +31,12 @@
   },
   "BANDHANBNK": {
     "signal": "SELL",
-    "score": -4.3,
+    "score": -4.8,
     "price": 155.25
   },
   "BHARTIARTL": {
     "signal": "HOLD",
-    "score": 2.9,
+    "score": 2.4,
     "price": 2021.2
   },
   "CELLO": {
@@ -56,7 +56,7 @@
   },
   "FINPIPE": {
     "signal": "SELL",
-    "score": -5.3,
+    "score": -4.8,
     "price": 138.41
   },
   "GOLD1-E": {
@@ -71,7 +71,7 @@
   },
   "HAL": {
     "signal": "BUY",
-    "score": 4.05,
+    "score": 3.55,
     "price": 5509.5
   },
   "HDFCAMC": {
@@ -81,17 +81,17 @@
   },
   "HDFCBANK": {
     "signal": "BUY",
-    "score": 5.4,
+    "score": 4.9,
     "price": 874.2
   },
   "HINDCOPPER": {
     "signal": "SELL",
-    "score": -5.05,
+    "score": -5.55,
     "price": 382.3
   },
   "HUDCO": {
     "signal": "SELL",
-    "score": -5.4,
+    "score": -4.4,
     "price": 153.55
   },
   "ICICIBANK": {
@@ -106,7 +106,7 @@
   },
   "JIOFIN": {
     "signal": "SELL",
-    "score": -4.6,
+    "score": -5.1,
     "price": 212.45
   },
   "KALYANKJIL": {
@@ -116,7 +116,7 @@
   },
   "KWIL": {
     "signal": "BUY",
-    "score": 4.75,
+    "score": 5.25,
     "price": 41.67
   },
   "NTPC": {
@@ -136,22 +136,17 @@
   },
   "SBIN": {
     "signal": "BUY",
-    "score": 4.9,
+    "score": 5.4,
     "price": 1119.4
-  },
-  "SILVERIETF-E": {
-    "signal": "SELL",
-    "score": -5.25,
-    "price": 140.61
   },
   "TARSONS": {
     "signal": "HOLD",
-    "score": 1.55,
+    "score": 0.55,
     "price": 270.25
   },
   "TITAN": {
     "signal": "BUY",
-    "score": 5.4,
+    "score": 4.9,
     "price": 4784.5
   },
   "UNIONBANK": {
@@ -166,7 +161,7 @@
   },
   "YESBANK": {
     "signal": "HOLD",
-    "score": -1.1,
+    "score": -0.6,
     "price": 18.05
   }
 }
