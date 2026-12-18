@@ -1,5 +1,18 @@
 {
-  "generated": "2026-12-18T01:21:06",
-  "alertCount": 0,
-  "alerts": []
+  "generated": "2026-12-18T18:00:16",
+  "alertCount": 1,
+  "alerts": [
+    {
+      "symbol": "NTPC",
+      "exchange": "nse",
+      "qty": 50,
+      "avgPrice": 356.0,
+      "currentPrice": 318.0,
+      "prevSignal": "HOLD",
+      "newSignal": "SELL",
+      "score": -3.4,
+      "change": "HOLD -> SELL",
+      "timestamp": "2026-12-18T18:00:16"
+    }
+  ]
 }
