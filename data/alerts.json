@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T21:26:32",
+  "generated": "2026-12-22T03:12:53",
   "alertCount": 2,
   "alerts": [
     {
@@ -7,24 +7,24 @@
       "exchange": "nse",
       "qty": 19,
       "avgPrice": 2056.55,
-      "currentPrice": 2002.4,
-      "prevSignal": "HOLD",
-      "newSignal": "BUY",
-      "score": 3.1,
-      "change": "HOLD -> BUY",
-      "timestamp": "2026-12-21T21:26:32"
+      "currentPrice": 2016.9,
+      "prevSignal": "BUY",
+      "newSignal": "HOLD",
+      "score": 2.6,
+      "change": "BUY -> HOLD",
+      "timestamp": "2026-12-22T03:12:53"
     },
     {
       "symbol": "NTPC",
       "exchange": "nse",
       "qty": 50,
       "avgPrice": 356.0,
-      "currentPrice": 322.55,
-      "prevSignal": "SELL",
-      "newSignal": "HOLD",
-      "score": -0.45,
-      "change": "SELL -> HOLD",
-      "timestamp": "2026-12-21T21:26:32"
+      "currentPrice": 319.05,
+      "prevSignal": "HOLD",
+      "newSignal": "SELL",
+      "score": -3.25,
+      "change": "HOLD -> SELL",
+      "timestamp": "2026-12-22T03:12:53"
     }
   ]
 }
