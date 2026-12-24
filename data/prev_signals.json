@@ -1,12 +1,12 @@
 {
   "APOLLOHOSP": {
     "signal": "BUY",
-    "score": 3.9,
+    "score": 4.4,
     "price": 9611.5
   },
   "ASIANPAINT": {
     "signal": "HOLD",
-    "score": -1.2,
+    "score": -1.7,
     "price": 2485.0
   },
   "ASTERDM": {
@@ -21,7 +21,7 @@
   },
   "AUBANK": {
     "signal": "SELL",
-    "score": -4.7,
+    "score": -4.2,
     "price": 939.7
   },
   "AXISBANK": {
@@ -31,7 +31,7 @@
   },
   "BANDHANBNK": {
     "signal": "SELL",
-    "score": -3.85,
+    "score": -3.35,
     "price": 150.0
   },
   "BHARTIARTL": {
@@ -46,17 +46,17 @@
   },
   "ECLERX": {
     "signal": "SELL",
-    "score": -4.5,
+    "score": -5.0,
     "price": 1600.7
   },
   "FCL": {
     "signal": "HOLD",
-    "score": 1.05,
+    "score": 0.55,
     "price": 45.59
   },
   "FINPIPE": {
     "signal": "SELL",
-    "score": -3.85,
+    "score": -4.35,
     "price": 133.39
   },
   "GOLD1-E": {
@@ -71,12 +71,12 @@
   },
   "HAL": {
     "signal": "BUY",
-    "score": 4.05,
+    "score": 3.55,
     "price": 5750.0
   },
   "HDFCAMC": {
     "signal": "BUY",
-    "score": 4.25,
+    "score": 4.75,
     "price": 2662.2
   },
   "HDFCBANK": {
@@ -91,7 +91,7 @@
   },
   "HUDCO": {
     "signal": "SELL",
-    "score": -4.75,
+    "score": -5.25,
     "price": 148.8
   },
   "ICICIBANK": {
@@ -106,7 +106,7 @@
   },
   "JIOFIN": {
     "signal": "SELL",
-    "score": -4.8,
+    "score": -4.3,
     "price": 201.78
   },
   "KALYANKJIL": {
@@ -116,7 +116,7 @@
   },
   "KWIL": {
     "signal": "BUY",
-    "score": 4.25,
+    "score": 3.75,
     "price": 39.81
   },
   "NTPC": {
@@ -126,7 +126,7 @@
   },
   "PAYTM": {
     "signal": "HOLD",
-    "score": 0.35,
+    "score": 1.35,
     "price": 1627.2
   },
   "RELIANCE": {
@@ -136,7 +136,7 @@
   },
   "SBIN": {
     "signal": "BUY",
-    "score": 4.8,
+    "score": 4.3,
     "price": 1086.2
   },
   "SILVERIETF-E": {
@@ -156,7 +156,7 @@
   },
   "UNIONBANK": {
     "signal": "HOLD",
-    "score": 2.0,
+    "score": 1.0,
     "price": 193.35
   },
   "VIYASH": {
@@ -166,7 +166,7 @@
   },
   "YESBANK": {
     "signal": "HOLD",
-    "score": -1.4,
+    "score": -0.9,
     "price": 18.3
   }
 }
