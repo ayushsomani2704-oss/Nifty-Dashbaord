@@ -1,172 +1,172 @@
 {
   "APOLLOHOSP": {
     "signal": "BUY",
-    "score": 5.9,
-    "price": 9484.5
+    "score": 5.05,
+    "price": 9457.5
   },
   "ASIANPAINT": {
-    "signal": "HOLD",
-    "score": 0.15,
-    "price": 2515.0
+    "signal": "SELL",
+    "score": -3.7,
+    "price": 2470.0
   },
   "ASTERDM": {
-    "signal": "HOLD",
-    "score": 1.25,
-    "price": 859.45
+    "signal": "BUY",
+    "score": 3.25,
+    "price": 875.2
   },
   "ATHERENERG": {
     "signal": "BUY",
-    "score": 4.25,
-    "price": 2156.65
+    "score": 3.25,
+    "price": 2158.0
   },
   "AUBANK": {
     "signal": "SELL",
     "score": -4.4,
-    "price": 949.2
+    "price": 952.0
   },
   "AXISBANK": {
     "signal": "BUY",
-    "score": 4.9,
-    "price": 1401.1
+    "score": 5.1,
+    "price": 1393.3
   },
   "BANDHANBNK": {
     "signal": "SELL",
     "score": -4.8,
-    "price": 151.1
+    "price": 152.4
   },
   "BHARTIARTL": {
     "signal": "HOLD",
-    "score": 1.3,
-    "price": 1990.0
+    "score": 1.7,
+    "price": 1940.0
   },
   "CELLO": {
     "signal": "SELL",
-    "score": -4.7,
-    "price": 354.55
+    "score": -4.25,
+    "price": 359.85
   },
   "ECLERX": {
     "signal": "HOLD",
-    "score": -0.45,
-    "price": 1660.85
+    "score": -1.2,
+    "price": 1626.35
   },
   "FCL": {
     "signal": "HOLD",
     "score": 0.4,
-    "price": 45.59
+    "price": 45.43
   },
   "FINPIPE": {
     "signal": "SELL",
     "score": -4.55,
-    "price": 132.07
+    "price": 130.74
   },
   "GOLD1-E": {
     "signal": "SELL",
-    "score": -4.95,
-    "price": 101.66
+    "score": -5.05,
+    "price": 102.81
   },
   "GROWW": {
     "signal": "BUY",
-    "score": 4.55,
-    "price": 242.9
+    "score": 4.95,
+    "price": 239.8
   },
   "HAL": {
     "signal": "BUY",
     "score": 4.55,
-    "price": 5727.0
+    "price": 5678.0
   },
   "HDFCAMC": {
     "signal": "BUY",
-    "score": 4.25,
-    "price": 2648.2
+    "score": 3.9,
+    "price": 2625.5
   },
   "HDFCBANK": {
     "signal": "BUY",
-    "score": 4.75,
-    "price": 865.0
+    "score": 4.55,
+    "price": 859.8
   },
   "HINDCOPPER": {
     "signal": "SELL",
     "score": -4.05,
-    "price": 378.2
+    "price": 377.5
   },
   "HUDCO": {
     "signal": "SELL",
     "score": -4.85,
-    "price": 146.9
+    "price": 146.5
   },
   "ICICIBANK": {
     "signal": "BUY",
-    "score": 4.6,
-    "price": 1632.1
+    "score": 4.45,
+    "price": 1630.0
   },
   "IDEA": {
     "signal": "SELL",
     "score": -4.5,
-    "price": 10.86
+    "price": 10.83
   },
   "JIOFIN": {
     "signal": "SELL",
     "score": -4.3,
-    "price": 204.5
+    "price": 203.1
   },
   "KALYANKJIL": {
     "signal": "BUY",
-    "score": 4.95,
-    "price": 713.5
+    "score": 4.55,
+    "price": 719.0
   },
   "KWIL": {
     "signal": "BUY",
-    "score": 4.6,
-    "price": 41.07
+    "score": 3.9,
+    "price": 40.54
   },
   "NTPC": {
     "signal": "SELL",
-    "score": -3.75,
-    "price": 319.4
+    "score": -4.9,
+    "price": 316.2
   },
   "PAYTM": {
     "signal": "HOLD",
-    "score": 1.45,
-    "price": 1670.0
+    "score": 1.8,
+    "price": 1608.8
   },
   "RELIANCE": {
     "signal": "SELL",
     "score": -3.5,
-    "price": 1235.0
+    "price": 1228.8
   },
   "SBIN": {
     "signal": "BUY",
-    "score": 4.6,
-    "price": 1091.8
+    "score": 3.9,
+    "price": 1092.0
   },
   "SILVERIETF-E": {
     "signal": "SELL",
-    "score": -4.25,
-    "price": 137.34
+    "score": -4.95,
+    "price": 141.05
   },
   "TARSONS": {
     "signal": "HOLD",
-    "score": -0.7,
-    "price": 260.7
+    "score": -1.4,
+    "price": 263.95
   },
   "TITAN": {
     "signal": "BUY",
-    "score": 4.4,
-    "price": 4845.0
+    "score": 4.05,
+    "price": 4776.0
   },
   "UNIONBANK": {
     "signal": "HOLD",
-    "score": 1.3,
-    "price": 196.0
+    "score": 1.5,
+    "price": 195.05
   },
   "VIYASH": {
     "signal": "SELL",
-    "score": -4.25,
-    "price": 226.75
+    "score": -4.7,
+    "price": 223.0
   },
   "YESBANK": {
     "signal": "HOLD",
-    "score": -1.9,
-    "price": 18.43
+    "score": -2.2,
+    "price": 19.7
   }
 }
