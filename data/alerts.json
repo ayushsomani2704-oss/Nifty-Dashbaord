@@ -1,18 +1,5 @@
 {
-  "generated": "2026-12-24T19:23:12",
-  "alertCount": 1,
-  "alerts": [
-    {
-      "symbol": "ECLERX",
-      "exchange": "bse",
-      "qty": 30,
-      "avgPrice": 1501.8,
-      "currentPrice": 1660.85,
-      "prevSignal": "SELL",
-      "newSignal": "HOLD",
-      "score": -1.45,
-      "change": "SELL -> HOLD",
-      "timestamp": "2026-12-24T19:23:12"
-    }
-  ]
+  "generated": "2026-12-25T02:19:20",
+  "alertCount": 0,
+  "alerts": []
 }

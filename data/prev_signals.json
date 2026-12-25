@@ -6,7 +6,7 @@
   },
   "ASIANPAINT": {
     "signal": "HOLD",
-    "score": 1.15,
+    "score": 0.15,
     "price": 2515.0
   },
   "ASTERDM": {
@@ -16,7 +16,7 @@
   },
   "ATHERENERG": {
     "signal": "BUY",
-    "score": 4.75,
+    "score": 4.25,
     "price": 2156.65
   },
   "AUBANK": {
@@ -41,12 +41,12 @@
   },
   "CELLO": {
     "signal": "SELL",
-    "score": -4.2,
+    "score": -4.7,
     "price": 354.55
   },
   "ECLERX": {
     "signal": "HOLD",
-    "score": -1.45,
+    "score": -0.45,
     "price": 1660.85
   },
   "FCL": {
@@ -76,12 +76,12 @@
   },
   "HDFCAMC": {
     "signal": "BUY",
-    "score": 4.75,
+    "score": 4.25,
     "price": 2648.2
   },
   "HDFCBANK": {
     "signal": "BUY",
-    "score": 5.25,
+    "score": 4.75,
     "price": 865.0
   },
   "HINDCOPPER": {
@@ -91,7 +91,7 @@
   },
   "HUDCO": {
     "signal": "SELL",
-    "score": -5.35,
+    "score": -4.85,
     "price": 146.9
   },
   "ICICIBANK": {
@@ -111,7 +111,7 @@
   },
   "KALYANKJIL": {
     "signal": "BUY",
-    "score": 5.45,
+    "score": 4.95,
     "price": 713.5
   },
   "KWIL": {
@@ -136,7 +136,7 @@
   },
   "SBIN": {
     "signal": "BUY",
-    "score": 4.1,
+    "score": 4.6,
     "price": 1091.8
   },
   "SILVERIETF-E": {
@@ -146,27 +146,27 @@
   },
   "TARSONS": {
     "signal": "HOLD",
-    "score": -1.2,
+    "score": -0.7,
     "price": 260.7
   },
   "TITAN": {
     "signal": "BUY",
-    "score": 4.9,
+    "score": 4.4,
     "price": 4845.0
   },
   "UNIONBANK": {
     "signal": "HOLD",
-    "score": 0.8,
+    "score": 1.3,
     "price": 196.0
   },
   "VIYASH": {
     "signal": "SELL",
-    "score": -4.75,
+    "score": -4.25,
     "price": 226.75
   },
   "YESBANK": {
     "signal": "HOLD",
-    "score": -0.9,
+    "score": -1.9,
     "price": 18.43
   }
 }
