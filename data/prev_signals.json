@@ -1,12 +1,12 @@
 {
   "APOLLOHOSP": {
     "signal": "BUY",
-    "score": 5.05,
+    "score": 5.55,
     "price": 9483.5
   },
   "ASIANPAINT": {
     "signal": "SELL",
-    "score": -4.2,
+    "score": -4.7,
     "price": 2477.9
   },
   "ASTERDM": {
@@ -16,7 +16,7 @@
   },
   "ATHERENERG": {
     "signal": "BUY",
-    "score": 3.75,
+    "score": 3.25,
     "price": 2160.0
   },
   "AUBANK": {
@@ -26,17 +26,17 @@
   },
   "AXISBANK": {
     "signal": "BUY",
-    "score": 4.6,
+    "score": 5.1,
     "price": 1394.0
   },
   "BANDHANBNK": {
     "signal": "SELL",
-    "score": -4.35,
+    "score": -4.85,
     "price": 150.1
   },
   "BHARTIARTL": {
     "signal": "HOLD",
-    "score": 1.2,
+    "score": 1.7,
     "price": 1946.4
   },
   "CELLO": {
@@ -46,7 +46,7 @@
   },
   "ECLERX": {
     "signal": "HOLD",
-    "score": 2.0,
+    "score": 2.5,
     "price": 1673.3
   },
   "FCL": {
@@ -71,7 +71,7 @@
   },
   "HAL": {
     "signal": "BUY",
-    "score": 4.45,
+    "score": 4.95,
     "price": 5645.0
   },
   "HDFCAMC": {
@@ -81,7 +81,7 @@
   },
   "HDFCBANK": {
     "signal": "BUY",
-    "score": 4.9,
+    "score": 5.4,
     "price": 857.55
   },
   "HINDCOPPER": {
@@ -91,12 +91,12 @@
   },
   "HUDCO": {
     "signal": "SELL",
-    "score": -4.35,
+    "score": -5.35,
     "price": 145.65
   },
   "ICICIBANK": {
     "signal": "BUY",
-    "score": 4.1,
+    "score": 4.6,
     "price": 1646.0
   },
   "IDEA": {
@@ -116,12 +116,12 @@
   },
   "KWIL": {
     "signal": "BUY",
-    "score": 5.1,
+    "score": 5.6,
     "price": 40.89
   },
   "NTPC": {
-    "signal": "HOLD",
-    "score": -2.75,
+    "signal": "SELL",
+    "score": -3.25,
     "price": 319.0
   },
   "PAYTM": {
@@ -131,22 +131,22 @@
   },
   "RELIANCE": {
     "signal": "SELL",
-    "score": -3.5,
+    "score": -4.0,
     "price": 1230.4
   },
   "SBIN": {
     "signal": "BUY",
-    "score": 4.1,
+    "score": 4.6,
     "price": 1101.8
   },
   "SILVERIETF-E": {
     "signal": "SELL",
-    "score": -5.05,
+    "score": -5.55,
     "price": 139.22
   },
   "TARSONS": {
     "signal": "HOLD",
-    "score": -0.7,
+    "score": -1.2,
     "price": 257.3
   },
   "TITAN": {
