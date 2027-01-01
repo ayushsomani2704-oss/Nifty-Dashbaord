@@ -6,7 +6,7 @@
   },
   "ASIANPAINT": {
     "signal": "SELL",
-    "score": -4.5,
+    "score": -4.0,
     "price": 2419.9
   },
   "ASTERDM": {
@@ -21,7 +21,7 @@
   },
   "AUBANK": {
     "signal": "SELL",
-    "score": -3.75,
+    "score": -3.25,
     "price": 950.55
   },
   "AXISBANK": {
@@ -31,22 +31,22 @@
   },
   "BANDHANBNK": {
     "signal": "SELL",
-    "score": -5.35,
+    "score": -4.85,
     "price": 148.5
   },
   "BHARTIARTL": {
     "signal": "HOLD",
-    "score": 1.1,
+    "score": 0.6,
     "price": 1957.0
   },
   "CELLO": {
     "signal": "SELL",
-    "score": -5.5,
+    "score": -5.0,
     "price": 342.05
   },
   "ECLERX": {
     "signal": "HOLD",
-    "score": 0.05,
+    "score": -0.45,
     "price": 1649.65
   },
   "FCL": {
@@ -61,7 +61,7 @@
   },
   "GOLD1-E": {
     "signal": "SELL",
-    "score": -3.75,
+    "score": -4.25,
     "price": 101.05
   },
   "GROWW": {
@@ -91,7 +91,7 @@
   },
   "HUDCO": {
     "signal": "SELL",
-    "score": -5.25,
+    "score": -4.75,
     "price": 147.85
   },
   "ICICIBANK": {
@@ -101,17 +101,17 @@
   },
   "IDEA": {
     "signal": "SELL",
-    "score": -4.35,
+    "score": -3.85,
     "price": 9.97
   },
   "JIOFIN": {
     "signal": "SELL",
-    "score": -5.0,
+    "score": -4.5,
     "price": 197.36
   },
   "KALYANKJIL": {
     "signal": "BUY",
-    "score": 5.45,
+    "score": 5.95,
     "price": 720.0
   },
   "KWIL": {
@@ -121,17 +121,17 @@
   },
   "NTPC": {
     "signal": "SELL",
-    "score": -6.0,
+    "score": -5.5,
     "price": 312.3
   },
   "PAYTM": {
     "signal": "HOLD",
-    "score": 1.3,
+    "score": 0.8,
     "price": 1687.2
   },
   "RELIANCE": {
     "signal": "SELL",
-    "score": -4.0,
+    "score": -3.5,
     "price": 1220.7
   },
   "SBIN": {
@@ -151,7 +151,7 @@
   },
   "TITAN": {
     "signal": "BUY",
-    "score": 5.2,
+    "score": 4.7,
     "price": 4795.2
   },
   "UNIONBANK": {
@@ -161,12 +161,12 @@
   },
   "VIYASH": {
     "signal": "SELL",
-    "score": -5.0,
+    "score": -4.5,
     "price": 219.4
   },
   "YESBANK": {
     "signal": "HOLD",
-    "score": 0.85,
+    "score": 1.35,
     "price": 21.71
   }
 }

@@ -1,18 +1,5 @@
 {
-  "generated": "2026-12-31T20:23:46",
-  "alertCount": 1,
-  "alerts": [
-    {
-      "symbol": "SBIN",
-      "exchange": "nse",
-      "qty": 50,
-      "avgPrice": 866.45,
-      "currentPrice": 1071.7,
-      "prevSignal": "BUY",
-      "newSignal": "HOLD",
-      "score": 2.5,
-      "change": "BUY -> HOLD",
-      "timestamp": "2026-12-31T20:23:46"
-    }
-  ]
+  "generated": "2027-01-01T02:35:13",
+  "alertCount": 0,
+  "alerts": []
 }
