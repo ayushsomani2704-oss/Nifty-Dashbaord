@@ -1,12 +1,12 @@
 {
   "APOLLOHOSP": {
     "signal": "BUY",
-    "score": 5.4,
+    "score": 4.9,
     "price": 9618.0
   },
   "ASIANPAINT": {
     "signal": "SELL",
-    "score": -4.5,
+    "score": -4.0,
     "price": 2451.1
   },
   "ASTERDM": {
@@ -16,7 +16,7 @@
   },
   "ATHERENERG": {
     "signal": "BUY",
-    "score": 5.3,
+    "score": 4.8,
     "price": 2092.0
   },
   "AUBANK": {
@@ -26,12 +26,12 @@
   },
   "AXISBANK": {
     "signal": "BUY",
-    "score": 4.4,
+    "score": 4.9,
     "price": 1401.7
   },
   "BANDHANBNK": {
     "signal": "SELL",
-    "score": -4.85,
+    "score": -4.35,
     "price": 148.2
   },
   "BHARTIARTL": {
@@ -56,22 +56,22 @@
   },
   "FINPIPE": {
     "signal": "SELL",
-    "score": -4.05,
+    "score": -4.55,
     "price": 125.86
   },
   "GOLD1-E": {
     "signal": "SELL",
-    "score": -5.25,
+    "score": -4.25,
     "price": 101.44
   },
   "GROWW": {
     "signal": "BUY",
-    "score": 4.55,
+    "score": 5.05,
     "price": 247.5
   },
   "HAL": {
     "signal": "BUY",
-    "score": 4.45,
+    "score": 3.95,
     "price": 5433.0
   },
   "HDFCAMC": {
@@ -81,12 +81,12 @@
   },
   "HDFCBANK": {
     "signal": "BUY",
-    "score": 4.9,
+    "score": 4.4,
     "price": 847.9
   },
   "HINDCOPPER": {
     "signal": "SELL",
-    "score": -5.55,
+    "score": -5.05,
     "price": 372.15
   },
   "HUDCO": {
@@ -96,7 +96,7 @@
   },
   "ICICIBANK": {
     "signal": "BUY",
-    "score": 4.45,
+    "score": 3.95,
     "price": 1623.8
   },
   "IDEA": {
@@ -111,7 +111,7 @@
   },
   "KALYANKJIL": {
     "signal": "BUY",
-    "score": 5.15,
+    "score": 4.15,
     "price": 693.7
   },
   "KWIL": {
@@ -141,12 +141,12 @@
   },
   "SILVERIETF-E": {
     "signal": "SELL",
-    "score": -4.95,
+    "score": -4.45,
     "price": 140.46
   },
   "TARSONS": {
     "signal": "HOLD",
-    "score": -2.2,
+    "score": -1.7,
     "price": 256.75
   },
   "TITAN": {
@@ -166,7 +166,7 @@
   },
   "YESBANK": {
     "signal": "HOLD",
-    "score": 1.2,
+    "score": 0.7,
     "price": 21.01
   }
 }

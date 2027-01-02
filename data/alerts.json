@@ -1,18 +1,5 @@
 {
-  "generated": "2027-01-01T20:40:47",
-  "alertCount": 1,
-  "alerts": [
-    {
-      "symbol": "AUBANK",
-      "exchange": "bse",
-      "qty": 14,
-      "avgPrice": 251.5,
-      "currentPrice": 965.35,
-      "prevSignal": "SELL",
-      "newSignal": "HOLD",
-      "score": -2.45,
-      "change": "SELL -> HOLD",
-      "timestamp": "2027-01-01T20:40:47"
-    }
-  ]
+  "generated": "2027-01-02T02:33:09",
+  "alertCount": 0,
+  "alerts": []
 }
